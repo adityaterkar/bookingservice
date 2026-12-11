@@ -4,7 +4,6 @@ const SOCIAL_LINKS = {
   instagram: 'https://www.instagram.com/aditya_terkar_2025?jplx=MWY1MmV1anhkZm40cQ==',
   facebook:  'https://www.facebook.com/share/199F9LNhg1/',
 }
-
 const Footer = () => {
   const links = {
     Company:  ['About Us', 'Careers', 'Blog', 'Press'],

@@ -6,25 +6,25 @@ const ReviewCard = ({ review, i }) => {
   return (
     <div
       ref={ref}
-      className="reveal card-3d bg-stone-200/60 rounded-2xl p-6 hover:shadow-xl shadow-petrol-900/10 transition-shadow duration-500 relative border border-stone-300 conic-border"
+      className="reveal card-3d bg-stone-200/60 rounded-2xl p-5 sm:p-6 hover:shadow-xl shadow-petrol-900/10 transition-shadow duration-500 relative border border-stone-300 conic-border"
       style={{ transitionDelay: `${i * 80}ms` }}
     >
-      <Quote className="absolute top-4 right-4 w-8 h-8 text-petrol-200" />
-      <div className="flex items-center gap-3 mb-4">
-        <div className="w-12 h-12 rounded-full bg-gradient-to-br from-petrol-500 to-petrol-700 text-ivory-100 flex items-center justify-center font-bold">
+      <Quote className="absolute top-4 right-4 w-6 h-6 sm:w-8 sm:h-8 text-petrol-200" />
+      <div className="flex items-center gap-3 mb-3 sm:mb-4">
+        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-petrol-500 to-petrol-700 text-ivory-100 flex items-center justify-center font-bold text-sm sm:text-base">
           {review.avatar}
         </div>
         <div>
-          <h4 className="font-bold text-charcoal-700">{review.name}</h4>
-          <p className="text-sm text-charcoal-500">{review.role}</p>
+          <h4 className="font-bold text-charcoal-700 text-sm sm:text-base">{review.name}</h4>
+          <p className="text-xs sm:text-sm text-charcoal-500">{review.role}</p>
         </div>
       </div>
-      <div className="flex gap-1 mb-3">
+      <div className="flex gap-1 mb-2 sm:mb-3">
         {Array.from({ length: review.rating }).map((_, j) => (
-          <Star key={j} className="w-4 h-4 text-terra-500 fill-terra-500" />
+          <Star key={j} className="w-3 h-3 sm:w-4 sm:h-4 text-terra-500 fill-terra-500" />
         ))}
       </div>
-      <p className="text-charcoal-600 leading-relaxed text-sm">{review.text}</p>
+      <p className="text-charcoal-600 leading-relaxed text-xs sm:text-sm">{review.text}</p>
     </div>
   )
 }
@@ -40,19 +40,19 @@ const Testimonials = () => {
   ]
 
   return (
-    <section id="testimonials" className="section-padding bg-stone-200/40">
-      <div className="container-custom">
-        <div className="text-center mb-16 reveal">
-          <span className="text-petrol-600 font-semibold text-sm uppercase tracking-wider">Testimonials</span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal-700 mt-2 mb-4">
+    <section id="testimonials" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-stone-200/40">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-10 sm:mb-16 reveal">
+          <span className="text-petrol-600 font-semibold text-xs sm:text-sm uppercase tracking-wider">Testimonials</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-charcoal-700 mt-2 mb-3 sm:mb-4">
             What Our <span className="text-petrol-600">Customers Say</span>
           </h2>
-          <p className="text-charcoal-500 max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-charcoal-500 max-w-2xl mx-auto">
             Real feedback from customers across Pune and Maharashtra.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {reviews.map((r, i) => <ReviewCard key={i} review={r} i={i} />)}
         </div>
       </div>

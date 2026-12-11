@@ -778,3 +778,16 @@ h6 {
     -ms-overflow-style: none;
     scrollbar-width: none;
 }
+/* Mobile Performance & Comfort */
+@media (max-width: 768px) {
+  /* Reduces heavy blurs on mobile which cause lag */
+  .animate-blob, .blur-3xl {
+    animation: none !important;
+    filter: blur(20px) !important;
+  }
+  
+  /* Ensure smooth touch scrolling */
+  body {
+    -webkit-overflow-scrolling: touch;
+  }
+}
