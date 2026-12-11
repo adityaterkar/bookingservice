@@ -28,7 +28,7 @@ const About = () => {
               Your Trusted <span className="text-petrol-600">Transport Partner</span>
             </h2>
             <p className="text-sm sm:text-base text-charcoal-500 mb-3 sm:mb-4 leading-relaxed">
-              With over 15 years of experience, TransitPro has become a trusted name for
+              With over 2 years of experience, RentEase has become a trusted name for
               reliable bus booking, Tata Haiwa cargo transport, and heavy-duty vehicle rentals
               across Maharashtra.
             </p>

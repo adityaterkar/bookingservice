@@ -24,7 +24,7 @@ const Footer = () => {
                 <Bus className="w-6 h-6 text-ivory-100" />
               </div>
               <span className="text-xl font-bold text-ivory-100">
-                Transit<span className="text-terra-400">Pro</span>
+                Rent<span className="text-terra-400">Ease</span>
               </span>
             </a>
             <p className="text-sm text-ivory-200/70 mb-6 leading-relaxed max-w-sm">

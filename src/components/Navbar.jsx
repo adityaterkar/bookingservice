@@ -38,7 +38,7 @@ const Navbar = ({ onBookNow }) => {
               <Bus className="w-6 h-6 text-ivory-100" />
             </div>
             <span className={`text-xl font-bold ${scrolled ? 'text-charcoal-700' : 'text-ivory-100'}`}>
-              Transit<span className="text-terra-500">Pro</span>
+              Rent<span className="text-terra-500">Ease</span>
             </span>
           </a>
 
