@@ -4,10 +4,12 @@ const SOCIAL_LINKS = {
   instagram: 'https://www.instagram.com/aditya_terkar_2025?jplx=MWY1MmV1anhkZm40cQ==',
   facebook:  'https://www.facebook.com/share/199F9LNhg1/',
 }
+
 const Footer = () => {
   const links = {
     Company:  ['About Us', 'Careers', 'Blog', 'Press'],
-    Services: ['Bus Booking', 'Tata Haiwa Cargo', 'Krain Delivery', 'Dumper Rental'],
+    // Added 1BHK / 1RK Flats to the Services list
+    Services: ['Bus Booking', 'Tata Haiwa', 'Crane Services', 'Dumper Rental', '1BHK / 1RK Flats'],
     Support:  ['Help Center', 'Terms of Service', 'Privacy Policy', 'Contact Us'],
   }
 
@@ -27,18 +29,20 @@ const Footer = () => {
                 Rent<span className="text-terra-400">Ease</span>
               </span>
             </a>
+            {/* Updated paragraph to include flat rentals */}
             <p className="text-sm text-ivory-200/70 mb-6 leading-relaxed max-w-sm">
-              Your trusted partner for reliable bus booking, Tata Haiwa cargo transport, and
-              heavy-duty vehicle rentals. Serving customers for over 15 years.
+              Your trusted partner for reliable vehicle rentals, crane services, and 1BHK/1RK flats. 
+              Serving customers for over 2+ years.
             </p>
             <div className="space-y-3 text-sm">
               <a href="tel:9270425062" className="flex items-center gap-2 hover:text-terra-300 transition-colors">
                 <Phone className="w-4 h-4 text-terra-400" />
                 <span className="font-semibold">9270425062</span>
               </a>
-              <a href="mailto:aditrkar2009@gmail.com" className="flex items-center gap-2 hover:text-terra-300 transition-colors">
+              {/* Fixed email typo (aditrkar -> aditterkar) */}
+              <a href="mailto:aditterkar2009@gmail.com" className="flex items-center gap-2 hover:text-terra-300 transition-colors">
                 <Mail className="w-4 h-4 text-terra-400" />
-                <span className="font-semibold">aditrkar2009@gmail.com</span>
+                <span className="font-semibold">aditterkar2009@gmail.com</span>
               </a>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-terra-400" />
@@ -65,7 +69,7 @@ const Footer = () => {
 
         <div className="border-t border-petrol-600 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-ivory-200/60">
-            © {new Date().getFullYear()} TransitPro. All rights reserved.
+            © {new Date().getFullYear()} RentEase. All rights reserved.
           </p>
 
           <div className="flex gap-3">
