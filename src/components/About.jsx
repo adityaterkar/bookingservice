@@ -2,10 +2,10 @@ import { Award, Users, Truck, MapPin } from 'lucide-react'
 
 const About = () => {
   const stats = [
-    { icon: Users,  value: '10,000+', label: 'Happy Customers' },
-    { icon: Truck,  value: '150+',    label: 'Vehicles' },
-    { icon: MapPin, value: '50+',     label: 'Cities Covered' },
-    { icon: Award,  value: '15+',     label: 'Years Experience' },
+    { icon: Users,  value: '1,000+', label: 'Happy Customers' },
+    { icon: Truck,  value: '20+',    label: 'Vehicles' },
+    { icon: MapPin, value: '40+',     label: 'Cities Covered' },
+    { icon: Award,  value: '2+',     label: 'Years Experience' },
   ]
 
   return (
@@ -17,7 +17,7 @@ const About = () => {
               alt="About us"
               className="rounded-2xl shadow-2xl shadow-petrol-900/20 w-full h-64 sm:h-96 object-cover hover:scale-[1.02] transition-transform duration-700" />
             <div className="absolute -bottom-4 sm:-bottom-6 -right-4 sm:-right-6 bg-terra-500 text-ivory-100 rounded-2xl p-4 sm:p-6 shadow-xl hidden sm:block animate-float">
-              <p className="text-2xl sm:text-4xl font-extrabold">15+</p>
+              <p className="text-2xl sm:text-4xl font-extrabold">2+</p>
               <p className="text-xs sm:text-sm">Years of Trust</p>
             </div>
           </div>
@@ -33,7 +33,7 @@ const About = () => {
               across Maharashtra.
             </p>
             <p className="text-sm sm:text-base text-charcoal-500 mb-6 sm:mb-8 leading-relaxed">
-              We specialize in operating top-quality Tata Haiwa trucks, Krain vans, dumpers,
+              We specialize in operating top-quality Tata Haiwa trucks, Crane, dumpers,
               and passenger buses. Safety, punctuality, and customer satisfaction are our
               foundation.
             </p>

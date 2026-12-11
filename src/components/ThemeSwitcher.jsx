@@ -2,9 +2,16 @@ import { useState } from 'react'
 import { Palette, Check } from 'lucide-react'
 import { useTheme, THEMES } from '../context/ThemeContext'
 
-const ThemeSwitcher = ({ scrolled }) => {
+// Added onThemeSelect prop to close the mobile menu
+const ThemeSwitcher = ({ scrolled, onThemeSelect }) => {
   const { theme, setTheme } = useTheme()
   const [open, setOpen] = useState(false)
+
+  const handleSelect = (id) => {
+    setTheme(id)
+    setOpen(false) // Closes the dropdown
+    if (onThemeSelect) onThemeSelect() // Closes the mobile hamburger menu
+  }
 
   return (
     <div className="relative">
@@ -18,7 +25,8 @@ const ThemeSwitcher = ({ scrolled }) => {
         }`}
       >
         <Palette className="w-4 h-4" />
-        <span className="hidden lg:inline text-sm capitalize">{theme}</span>
+        {/* Shows the active theme name (e.g., "Petrol") */}
+        <span className="hidden lg:inline text-sm capitalize">{theme} Theme</span>
       </button>
 
       {open && (
@@ -33,7 +41,7 @@ const ThemeSwitcher = ({ scrolled }) => {
               {THEMES.map((t) => (
                 <button
                   key={t.id}
-                  onClick={() => { setTheme(t.id); setOpen(false) }}
+                  onClick={() => handleSelect(t.id)}
                   className="w-full text-left px-3 py-2.5 rounded-lg hover:bg-stone-200 transition-colors flex items-center gap-3 group"
                 >
                   <div className="flex gap-1">

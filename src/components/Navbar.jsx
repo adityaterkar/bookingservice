@@ -56,6 +56,7 @@ const Navbar = ({ onBookNow }) => {
               </a>
             ))}
 
+            {/* Desktop Theme Switcher */}
             <ThemeSwitcher scrolled={scrolled} />
 
             <a
@@ -93,7 +94,8 @@ const Navbar = ({ onBookNow }) => {
               </a>
             ))}
             <div className="pt-2 border-t border-stone-300">
-              <ThemeSwitcher scrolled />
+              {/* Passes setIsOpen(false) to close the menu when a theme is clicked */}
+              <ThemeSwitcher scrolled onThemeSelect={() => setIsOpen(false)} />
             </div>
             <button onClick={onBookNow} className="btn-accent w-full mt-2">
               Book Now

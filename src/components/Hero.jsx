@@ -31,12 +31,12 @@ const Hero = ({ onBookNow }) => {
 
       <div className="container-custom px-4 sm:px-6 lg:px-8 relative z-10 pt-20 pb-10">
         <div className="max-w-4xl mx-auto text-center">
+          {/* Updated Trust Badge to 1,000+ */}
           <div className="inline-flex items-center gap-2 bg-ivory-100/10 backdrop-blur-md border border-ivory-100/20 rounded-full px-3 sm:px-4 py-1.5 sm:py-2 mb-6 sm:mb-8 animate-fade-in">
             <span className="w-2 h-2 bg-terra-400 rounded-full animate-pulse"></span>
-            <span className="text-ivory-100 text-xs sm:text-sm">Trusted by 10,000+ customers</span>
+            <span className="text-ivory-100 text-xs sm:text-sm">Trusted by 1,000+ customers</span>
           </div>
 
-          {/* Fixed text size for mobile */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-ivory-100 mb-4 sm:mb-6 leading-[1.1] sm:leading-[1.05]">
             <SplitText text="Your Journey," />
             <br />
@@ -46,13 +46,14 @@ const Hero = ({ onBookNow }) => {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-ivory-200/85 mb-8 sm:mb-10 max-w-2xl mx-auto px-2">
-            Book premium buses, Tata Haiwa trucks, Krain vans, and Dumpers for any occasion.
-            Safe, comfortable, and affordable transportation at your fingertips.
+            Book premium buses, Tata Haiwa trucks, Cranes, Dumpers, and 1BHK/1RK flats. 
+            Safe, comfortable, and affordable rentals at your fingertips.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-10 sm:mb-12 px-4 sm:px-0">
+            {/* Updated Button Text */}
             <button ref={ctaRef} onClick={onBookNow} className="btn-accent text-base sm:text-lg group w-full sm:w-auto justify-center">
-              Book Your Ride
+              Book Your Service
               <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
             </button>
             <a href="#fleet" className="btn-secondary text-base sm:text-lg w-full sm:w-auto text-center">
@@ -69,9 +70,9 @@ const Hero = ({ onBookNow }) => {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-6 max-w-3xl mx-auto mt-10 sm:mt-14">
             {[
-              { icon: Shield, title: 'Safe & Secure', desc: 'Verified drivers & vehicles' },
+              { icon: Shield, title: 'Safe & Secure', desc: 'Verified drivers & properties' },
               { icon: Clock,  title: '24/7 Service',  desc: 'Round the clock availability' },
-              { icon: MapPin, title: 'Wide Coverage', desc: 'All major routes covered' },
+              { icon: MapPin, title: 'Wide Coverage', desc: 'All major routes & prime locations' },
             ].map((item, i) => (
               <div
                 key={i}

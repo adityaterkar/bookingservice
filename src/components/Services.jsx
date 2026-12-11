@@ -1,4 +1,4 @@
-import { Users, Briefcase, Truck, Package, Heart, GraduationCap } from 'lucide-react'
+import { Users, Briefcase, Truck, Package, Key, GraduationCap } from 'lucide-react'
 import { useTilt } from '../hooks/useTilt'
 
 const TiltCard = ({ service, i }) => {
@@ -22,9 +22,9 @@ const Services = () => {
   const services = [
     { icon: Users,         title: 'Passenger Bus Service', desc: 'Comfortable seating for group travel, tours, and events. From 20 to 60 seats available.' },
     { icon: Briefcase,     title: 'Corporate Transport',   desc: 'Reliable daily employee transportation with GPS tracking and professional drivers.' },
-    { icon: Truck,         title: 'Tata Haiwa Cargo',      desc: 'Heavy-duty Tata Haiwa trucks for large shipments across city and intercity routes.' },
-    { icon: Package,       title: 'Krain Delivery',        desc: 'Fast and secure parcel delivery service with real-time tracking updates.' },
-    { icon: Heart,         title: 'Wedding & Events',      desc: 'Special event transportation with decorated vehicles and premium service.' },
+    { icon: Truck,         title: 'Tata Haiwa',      desc: 'Heavy-duty Tata Haiwa trucks for large shipments across city and intercity routes.' },
+    { icon: Package,       title: 'Crane Service',        desc: 'Specialized crane vehicle for lifting, lowering, and moving heavy materials vertically and horizontally to places manual labor cannot reach.' },
+    { icon: Key,           title: '1BHK & 1RK Flat Rentals', desc: 'Well-maintained flats available for rent in Sus, Pune. Ideal for families and professionals.' },
     { icon: GraduationCap, title: 'School Trips',          desc: 'Safe and supervised student transportation with certified drivers and attendants.' },
   ]
 
@@ -37,7 +37,7 @@ const Services = () => {
             What We <span className="text-petrol-600">Offer</span>
           </h2>
           <p className="text-sm sm:text-base text-charcoal-500 max-w-2xl mx-auto">
-            From passenger transport to Tata Haiwa cargo delivery, we've got you covered.
+            From passenger transport to cargo delivery and flat rentals, we've got you covered.
           </p>
         </div>
 
