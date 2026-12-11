@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import CircularGallery from './components/CircularGallery'
@@ -26,6 +27,7 @@ function App() {
       <Testimonials />
       <Contact />
       <Footer />
+      <Analytics />
     </div>
   )
 }
